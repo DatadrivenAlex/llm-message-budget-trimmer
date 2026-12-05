@@ -1,0 +1,23 @@
+{
+  "budget": 11,
+  "turns": [
+    {
+      "id": "t1",
+      "cost": 5,
+      "messages": [
+        "user: hello",
+        "assistant: hello"
+      ]
+    },
+    {
+      "id": "t2",
+      "cost": 7,
+      "messages": [
+        "user: search",
+        "assistant: tool call",
+        "tool: result",
+        "assistant: answer"
+      ]
+    }
+  ]
+}
